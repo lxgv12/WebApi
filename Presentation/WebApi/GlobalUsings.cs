@@ -1,0 +1,14 @@
+﻿global using Application;
+global using Application.Features.CompanyManager.Commands;
+global using Application.Features.CompanyManager.Queries;
+global using Infrastructure;
+global using Infrastructure.DataAccessManager.EFCore;
+global using MediatR;
+global using Microsoft.AspNetCore.Diagnostics;
+global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.OpenApi.Models;
+global using WebApi.BackEnd;
+global using WebApi.BackEnd.Common.Base;
+global using WebApi.BackEnd.Common.Handlers;
+global using WebApi.BackEnd.Common.Middlewares;
+global using WebApi.BackEnd.Common.Models;

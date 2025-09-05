@@ -1,0 +1,14 @@
+﻿global using Application.Common.Behaviors;
+global using Application.Common.CQS.Queries;
+global using Application.Common.Extensions;
+global using Application.Common.Repositories;
+global using AutoMapper;
+global using Domain.Common;
+global using Domain.Entities;
+global using FluentValidation;
+global using MediatR;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.Extensions.DependencyInjection;
+global using Microsoft.Extensions.Logging;
+global using System.ComponentModel;
+global using System.Reflection;
